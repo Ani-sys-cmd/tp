@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+httpx
+requests
+pydantic
+jsonschema
+gymnasium
+stable-baselines3
+torch
+sqlalchemy
+python-dotenv
+python-multipart
+# Optional: sentence-transformers, faiss-cpu if you use vector search locally

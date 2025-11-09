@@ -1,0 +1,7 @@
+{
+  "text": "{\"test_name\": \"stub_test\", \"method\": \"POST\", \"path\": \"/users\", \"payload\": {\"name\": \"Jane Doe\"}, \"assertions\": [{\"type\": \"status_code\", \"value\": 201}]}",
+  "meta": {
+    "model": "gemini-1.5",
+    "ts": 1762668019.4380991
+  }
+}
